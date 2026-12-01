@@ -46,9 +46,8 @@ class WilayahConsole extends Command
             }
         } catch (\Exception $ex) {
             $io->error($ex->getMessage());
-            return [
-                'error' => $ex->getMessage(),
-            ];
+
+            return self::FAILURE;
         }
 
         return self::SUCCESS;

@@ -39,7 +39,6 @@ class DesaFixtures extends Fixture implements FixtureGroupInterface, DependentFi
             try {
                 $villages = $this->villageSourceReader->filterByDistrictId($row['code'], $this->configs['desa']);
             } catch (\Exception $ex) {
-                dump($ex->getMessage());
                 continue;
             }
 

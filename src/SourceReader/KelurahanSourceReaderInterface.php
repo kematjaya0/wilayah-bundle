@@ -12,5 +12,5 @@ namespace Kematjaya\WilayahBundle\SourceReader;
  */
 interface KelurahanSourceReaderInterface
 {
-    //put your code here
+    public function read(): array;
 }
